@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(252, 252, 229);
+        }
+        h1{
+            color: darkgreen;
+            text-align: center;
+        }
+        .page{
+            text-align: center;
+        }
+        .answer-box{
+            position: relative;
+            justify-content: flex-start;
+            height: 100px;
+            width: 200px;
+            border-radius: 10px;
+            background-color: rgb(192, 228, 186);
+            margin: 0 auto;
+        }
+        .answer{
+            position: absolute;
+            bottom: 10px;            
+            right: 10px;             
+            font-size: 24px;
+            font-weight: bold;
+            color: darkgreen;
+        }
+        .btn{
+            background-color: rgb(207, 235, 164);
+            border-radius: 5px;
+            border: solid rgb(152, 209, 126);
+            color: rgb(5, 80, 27) ;
+            margin: 5px;
+        }
+        footer{
+            text-align: center;
+            color: darkgreen;
+        }
+    </style>
+</head>
+<body>
+    <h1>CALCUATOR</h1>
+    <div class="page">
+    <div class="answer-box page">
+        <span class="answer" id="result"></span>
+    </div><br>
+    <input type="number" id="num1"  placeholder="Enter first Number"><br><br>
+    <input type="number" id="num2" placeholder="Enter first Number"><br><br>
+
+    <button id="plus" onclick="Add()" class="btn">Addition</button>         
+    <button id="plus" onclick="Sub()" class="btn">Subtract</button><br><br>
+    <button id="plus" onclick="Mul()" class="btn">Multiply</button>
+    <button id="plus" onclick="DIV()" style="margin: 5px;" class="btn">Division</button><br><br>
+    <button onclick="Clear()" class="btn">Clear Screen</button>
+
+    </div>
+    <script>
+        function Add(){
+            let a = parseFloat(document.getElementById("num1").value);
+            let b = parseFloat(document.getElementById("num2").value);
+            let sum = a + b;
+            document.getElementById("result").innerHTML = "Sum: " + sum ;
+        }
+        function Sub(){
+            let a = parseFloat(document.getElementById("num1").value);
+            let b = parseFloat(document.getElementById("num2").value);
+            let minus = a - b;
+            document.getElementById("result").innerHTML = "Subtraction : " + minus ;
+        }
+        function Mul(){
+            let a = parseFloat(document.getElementById("num1").value);
+            let b = parseFloat(document.getElementById("num2").value);
+            let prod = a * b;
+            document.getElementById("result").innerHTML = "Product: " + prod ;
+        }
+        function DIV(){
+            let a = parseFloat(document.getElementById("num1").value);
+            let b = parseFloat(document.getElementById("num2").value);
+            let divi = a / b;
+            document.getElementById("result").innerHTML = "Division: " + divi ;
+        }
+        function Clear(){
+            document.getElementById("num1").value = "";
+            document.getElementById("num2").value = "";
+            document.getElementById("result").innerHTML = "";
+        }
+
+    </script>
+    <br>
+    <footer>
+    <p>Made by Fatima Munir</p>
+</footer>
+
+</body>
+</html>
